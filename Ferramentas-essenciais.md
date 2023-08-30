@@ -22,3 +22,16 @@
 # Google Colaboratory
 
 O [Colab](https://colab.google/) é um serviço hospedado na nuvem do Jupyter Notebook que não requer configuração para ser usado e fornece acesso gratuito a recursos de computação, incluindo GPUs e TPUs. Ele facilita o processo de aprender a programar, além de permitir que você acesse seu projeto de qualquer computador conectado à internet. O Colab é especialmente adequado para aprendizado de máquina, ciência de dados e educação.
+
+
+***
+# Gerenciando suas referências bibliográficas
+
+Se você ainda não sabe, vai acabar descobrindo que organizar todos or artigos e trabalhos que você vai ler ao longo da pesquisa pode ser muito difícil.
+
+Pensando nisso, sugiro que você use desde o começo alguma ferramenta para te ajudar na tarefa. As duas mais famosas são:
+
+* [Mendeley](https://www.mendeley.com/): Ele permite que você faça anotações e destaques nos PDFs do trabalho, pesquise por trabalhos na sua coleção, organize-os por tema, e muito mais. Ele também tem integração com o Word, e permite que você importe suas citações diretamente no programa enquanto digita seu trabalho. Na nuvem, ele possui um limite de armazenamento de 2GB, o que deve ser suficiente para guardar muitos PDFs.
+* [Zotero](https://www.zotero.org/): Outra opção muito similar ao Mendeley, com menos espaço na nuvem, porém não exige que os arquivos do seu computador sejam sincronizados com a nuvem (O Mendeley sim). 
+
+[Este site](https://www.library.yorku.ca/web/research-learn/citing-your-work-academic-integrity/citations/zotero-vs-mendeley-comparison/) mostra uma comparação entre os dois serviços para você escolher.
