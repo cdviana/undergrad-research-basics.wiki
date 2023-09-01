@@ -6,7 +6,7 @@
 
 <p>Ao criar seus projetos no GitHub, que ficam organizados em repositórios, seu perfil também se torna um portifólio, que você pode usar para demonstrar as habilidades de programação que você adquiriu, com quais projetos você colaborou, e também quais projetos iniciou por conta própria.</p>
 
-<p>Para começar a usar o GitHub, basta criar uma conta. Estudantes têm acesso a vantagens exclusivas, que você pode conferir no link <a rel="noreferrer noopener" href="https://education.github.com/students" target="_blank">https://education.github.com/students</a> .</p>
+<p>Para começar a usar o GitHub, basta criar uma conta. Estudantes têm acesso a vantagens exclusivas, que você pode conferir no link <a rel="noreferrer noopener" href="https://education.github.com/students" target="_blank">https://education.github.com/students</a> . Se você tiver algum problema, pode seguir os passos explicados neste vídeo <a rel="noreferrer noopener" href="https://youtu.be/g3SQm9I3ZUc?si=lytts0wjhaLxKqwD" target="_blank">https://youtu.be/g3SQm9I3ZUc?si=lytts0wjhaLxKqwD</a></p>
 
 <p>Para criar seu primeiro repositório (<em>repo</em> no jargão da rede) e conhecer sobre as principais funcionalidades, leia os itens da seção "Como começar a usar o GitHub" no site <a href="https://ebaconline.com.br/blog/o-que-e-github" target="_blank" rel="noreferrer noopener">https://ebaconline.com.br/blog/o-que-e-github</a>. </p>
 
