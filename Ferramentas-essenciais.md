@@ -23,9 +23,13 @@
 
 O [Colab](https://colab.google/) é um serviço hospedado na nuvem do Jupyter Notebook que não requer configuração para ser usado e fornece acesso gratuito a recursos de computação, incluindo GPUs e TPUs. Ele facilita o processo de aprender a programar, além de permitir que você acesse seu projeto de qualquer computador conectado à internet. O Colab é especialmente adequado para aprendizado de máquina, ciência de dados e educação.
 
-Leia o tutorial abaixo
+Leia o tutorial abaixo e teste com o notebook de exemplo.
 * [Google Colab: o que é, tutorial de como usar e criar códigos](https://www.alura.com.br/artigos/google-colab-o-que-e-e-como-usar)
 * [Notebook de exemplo](https://colab.research.google.com/notebooks/intro.ipynb), que você pode clicar em `Arquivo > Salvar uma cópia no Drive` para salvar no seu Google Drive e fazer alguns experimentos
+
+> ✍ **Lembre-se**: você sempre pode complementar seus estudos com uma boa pesquisa na internet!
+
+> ⚠️ Mas, tenho uma dica: foque em uma referência por vez. A internet tem muito material, e é fácil se perder em tanto conteúdo. Conforme sua jornada de aprendizado avança, busque seguir os conteúdos dos locais em que você achou mais fácil entender, sejam autores de vídeos ou textos.
 
 ***
 # Gerenciando suas referências bibliográficas
