@@ -7,6 +7,12 @@ Se você é bolsista de algum programa, leia atentamente as instruções contida
 
 ***
 
+# Metodologia científica
+
+A elaboração de um trabalho científico tem algumas particularidades. A Metodologia Científica é o estudo dos métodos ou dos instrumentos necessários para a elaboração de um trabalho científico.
+
+Recomendo assistir a playlist de aulas [Projetos e Métodos para a Produção do Conhecimento](https://youtube.com/playlist?list=PLxI8Can9yAHePQrbm_Z5TZD278IlPyNUL&si=RGSvI3V7NXS12P-a), com a Profa. Darlene Ferreira, em especial a aula 6 [Organização de trabalho científico](https://youtu.be/zS72bOJ3DZw?si=BdB0AsQG8YgtVuwz).
+
 # Dicas para elaborar os relatórios
 
 No desenvolvimento da pesquisa de iniciação científica, você terá que entregar dois relatórios: um de progresso (após 6 meses) e um final (após 12 meses). Estes relatórios deverão ser encaminhados **dentro do prazo** à orientadora para posterior inserção no sistema Atena. A não entrega dos relatórios pode levar à suspensão dos pagamentos, então preste muita atenção aos prazos.
