@@ -16,13 +16,15 @@ A elaboração de um trabalho científico tem algumas particularidades. A Metodo
 
 No caso da IC, recomendo assistir a playlist de aulas [Projetos e Métodos para a Produção do Conhecimento](https://youtube.com/playlist?list=PLxI8Can9yAHePQrbm_Z5TZD278IlPyNUL&si=RGSvI3V7NXS12P-a), com a Profa. Darlene Ferreira, em especial a aula 6 [Organização de trabalho científico](https://youtu.be/zS72bOJ3DZw?si=BdB0AsQG8YgtVuwz).
 
-# Dicas para elaborar os relatórios
+***
+
+# 👉 Dicas para elaborar os relatórios
 
 No desenvolvimento da pesquisa de iniciação científica, você terá que entregar dois relatórios: um de progresso (após 6 meses) e um final (após 12 meses). Estes relatórios deverão ser encaminhados **dentro do prazo** à orientadora para posterior inserção no sistema Atena. A não entrega dos relatórios pode levar à suspensão dos pagamentos, então preste muita atenção aos prazos.
 
 > O relatório parcial deve ser anexado no sistema Atena em até 15 (quinze) dias depois de completar 6 (seis) meses de vigência do projeto.
 
-Eu criei um modelo geral de relatório, com comentários que vão te ajudar a preencher as seções. Idealmente você deverá:
+Eu criei um [modelo geral de relatório](https://docs.google.com/document/d/1kFs5wfz_uySh25mCGFw41ljAJiwHKLTC/edit?usp=sharing&ouid=109799330561426061308&rtpof=true&sd=true), com comentários que vão te ajudar a preencher as seções. Idealmente você deverá:
 
 1. Criar uma pasta no Google Drive onde você irá salvar tudo relacionado ao projeto. Sugiro organizar em pastas (artigos, relatórios, dados, código, etc.). Depois, irá fazer uma cópia do modelo de relatório para o seu Google Drive, e compartilhar com a orientadora. Isso permitirá o desenvolvimento do texto de forma colaborativa;
 
@@ -37,6 +39,15 @@ A seguir, separei alguns exemplos de relatórios de IC que você pode usar para 
 * [Debora Susan Silveira (UFPR) - Mapeamento das formas do relevo na escala 1:50.000 utilizando atributos topográficos](http://www.lageo.ufpr.br/site/wp-content/uploads/2015/10/relatorio_final_IC_debora_2014-2015.pdf)
 * [Lana Silva (INPE) - Preparação e caracterização de catalisadores de Ru/Al2O3, Ir/Al2O3 e Ir-Ru/Al2O3](http://mtc-m21c.sid.inpe.br/col/sid.inpe.br/mtc-m21c/2020/06.26.19.19/doc/Silva_preparacao.pdf)
 * [Eduardo Sarruf (PUC-RIO) - Geração de cenários de probabilidade de turbiditos utilizando métodos geofísicos](https://www.puc-rio.br/ensinopesq/ccpg/pibic/relatorio_resumo2020/download/relatorios/CTC/MAT/MAT-Eduardo%20Sarruf.pdf)
+
+***
+# 👉 Citações e referências
+
+Se você assistiu as aulas de [Projetos e Métodos para a Produção do Conhecimento](https://youtube.com/playlist?list=PLxI8Can9yAHePQrbm_Z5TZD278IlPyNUL&si=RGSvI3V7NXS12P-a), já deve estar familiarizado com os diferentes tipos de citação, e como formatamos as referências bibliográficas. 
+
+As [normas da USP para teses e dissertações](https://www.teses.usp.br/index.php?option=com_content&view=article&id=52&Itemid=67&lang=pt-br) permitem a escolha entre os formatos ABNT (Associação Brasileira de Normas Técnicas), APA (American Psychological Association), ISO (International Organization for Standardization) e Vancouver. Já no IGc, o padrão da pós-graduação é o da GSA (Geological Society of America), e você pode conferir no [Guia de teses e dissertações do IGc](https://igc.usp.br/biblioteca/wp-content/uploads/sites/6/2019/05/Guia_para_Teses_e_Dissertacoes.pdf).
+
+[Neste outro guia](https://usp.br/sddarquivos/arquivos/citacoes10520.pdf) elaborado pelo serviço de bibliotecas da USP Bauru, você pode conferir como as citações e referências são elaboradas de acordo com a nova norma da ABNT (ABNT NBR 10520:2023).
 
 ***
 
