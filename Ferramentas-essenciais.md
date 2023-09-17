@@ -42,3 +42,5 @@ Pensando nisso, sugiro que você use desde o começo alguma ferramenta para te a
 * [Zotero](https://www.zotero.org/): Outra opção muito similar ao Mendeley, com menos espaço na nuvem, porém não exige que os arquivos do seu computador sejam sincronizados com a nuvem (O Mendeley sim). 
 
 [Este site](https://www.library.yorku.ca/web/research-learn/citing-your-work-academic-integrity/citations/zotero-vs-mendeley-comparison/) mostra uma comparação entre os dois serviços para você escolher.
+
+
