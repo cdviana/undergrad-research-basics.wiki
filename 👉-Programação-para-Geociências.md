@@ -8,7 +8,7 @@ Quando fazemos qualquer atividade, seguimos uma sequência lógica, mesmo que de
 A lógica te ajuda a desenvolver o raciocínio aplicado na formulação e resolução de problemas computacionais. Apesar das recomendações desse repositório estarem focadas em Python, entender a lógica te permitirá aprender outras linguagens com mais facilidade.
 
 Alguns recursos adicionais que podem te ajudar:
-* [Este livro interativo](https://panda.ime.usp.br/cc110/static/cc110/index.html), chamado _Introdução à Computação com Python: um curso interativo _
+* [Este livro interativo](https://panda.ime.usp.br/cc110/static/cc110/index.html), chamado _Introdução à Computação com Python: um curso interativo_
 * Os materiais da disciplina MAC0115 no e-disciplinas, do IME-USP
 * [Este outro livro interativo](https://panda.ime.usp.br/pensepy/static/pensepy/index.html), chamado _Como Pensar Como um Cientista da Computação_ 
 
