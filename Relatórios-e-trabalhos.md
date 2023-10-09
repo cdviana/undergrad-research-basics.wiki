@@ -7,7 +7,7 @@ Se você é bolsista de algum programa, leia atentamente as instruções contida
 
 ***
 
-# 👉 Metodologia científica
+# Metodologia científica
 
 A elaboração de um trabalho científico tem algumas particularidades. A Metodologia Científica é o estudo dos métodos ou dos instrumentos necessários para a sua elaboração, e conhecê-la vai te ajudar a desenvolver melhores projetos de pesquisa.
 
@@ -18,7 +18,7 @@ No caso da IC, recomendo assistir a playlist de aulas [Projetos e Métodos para 
 
 ***
 
-# 👉 Dicas para elaborar os relatórios
+# Dicas para elaborar os relatórios
 
 No desenvolvimento da pesquisa de iniciação científica, você terá que entregar dois relatórios: um de progresso (após 6 meses) e um final (após 12 meses). Estes relatórios deverão ser encaminhados **dentro do prazo** à orientadora para posterior inserção no sistema Atena. A não entrega dos relatórios pode levar à suspensão dos pagamentos, então preste muita atenção aos prazos.
 
@@ -41,7 +41,7 @@ A seguir, separei alguns exemplos de relatórios de IC que você pode usar para 
 * [Eduardo Sarruf (PUC-RIO) - Geração de cenários de probabilidade de turbiditos utilizando métodos geofísicos](https://www.puc-rio.br/ensinopesq/ccpg/pibic/relatorio_resumo2020/download/relatorios/CTC/MAT/MAT-Eduardo%20Sarruf.pdf)
 
 ***
-# 👉 Citações e referências
+# Citações e referências
 
 Se você assistiu as aulas de [Projetos e Métodos para a Produção do Conhecimento](https://youtube.com/playlist?list=PLxI8Can9yAHePQrbm_Z5TZD278IlPyNUL&si=RGSvI3V7NXS12P-a), já deve estar familiarizado com os diferentes tipos de citação, e como formatamos as referências bibliográficas. 
 
