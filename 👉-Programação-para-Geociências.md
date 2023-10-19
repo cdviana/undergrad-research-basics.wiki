@@ -13,7 +13,11 @@ A lógica te ajuda a desenvolver o raciocínio aplicado na formulação e resolu
 * [Artigo: Algoritmos e lógica de programação](https://www.alura.com.br/artigos/algoritmos-e-logica-de-programacao)
 * [Vídeo: Lógica de programação, por onde começar? - Attekita Dev](https://www.youtube.com/watch?v=gMxQ8vxH9Vk)
 * [Shorts: Qual o melhor caminho pra quem está começando em programação?](https://youtube.com/shorts/d8L4vk9oU-g?si=FOFifg17eErubTyq)
-
+* [Livro: Algoritmos e estruturas de dados](https://www.inf.ufpr.br/marcos/livro_alg1/livro_alg1.pdf)
+* [Livro: Algoritmos e programação](https://www.ifmg.edu.br/ceadop3/apostilas/algoritmos-e-programacao)
+* [Livro: Introdução a algoritmos e programação](https://www.ferrari.pro.br/home/documents/FFerrari-CCechinel-Introducao-a-algoritmos.pdf)
+* [Livro: Lógica de programação para iniciantes](https://dicasdeprogramacao.com.br/download/ebook-logica-de-programacao-para-iniciantes.pdf)
+* [Repo: Disciplina paradigmas de computação UnB](https://github.com/edsomjr/Paradigmas)
 
 
 ***
@@ -27,6 +31,7 @@ Ela foi lançada por [Guido Van Rossum em 1991](https://pt.wikipedia.org/wiki/Py
 
 Abaixo, temos uma lista com sugestões de materiais e cursos gratuitos que você pode usar para estudar no seu ritmo:
 
+* [Apostila Python e orientação a objetos](https://www.alura.com.br/apostila-python-orientacao-a-objetos/)
 * Os materiais da disciplina MAC0115 no [e-disciplinas](https://edisciplinas.usp.br/), do IME-USP
 * [Livro interativo _Introdução à Computação com Python: um curso interativo_](https://panda.ime.usp.br/cc110/static/cc110/index.html)
 * [Livro interativo _Como Pensar Como um Cientista da Computação_](https://panda.ime.usp.br/pensepy/static/pensepy/index.html)
