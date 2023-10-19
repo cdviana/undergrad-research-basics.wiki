@@ -1,6 +1,6 @@
 # GitHub
 
-<p>Para quem vai trabalhar com programação, uma ferramenta indispensável é o <a href="https://git-scm.com/">Git</a>, que nada mais é do que um sistema de controle de versões (VCS) do seu código. Esse sistema ajuda a registrar e rastrear modificações realizadas no código à medida que o projeto avança, permitindo comparar e analisar mudanças, e, principalmente, revertê-las naso algo dê errado. Ou seja, usando o sistema você fica tranquilo para desenvolver seu projeto.</p>
+<p>Para quem vai trabalhar com programação, uma ferramenta indispensável é o <a href="https://git-scm.com/">Git</a>, que nada mais é do que um sistema de controle de versões (VCS) do seu código. Esse sistema ajuda a registrar e rastrear modificações realizadas no código à medida que o projeto avança, permitindo comparar e analisar mudanças, e, principalmente, revertê-las caso algo dê errado. Ou seja, usando o sistema você fica tranquilo para desenvolver seu projeto.</p>
 
 <p>O <a href="https://github.com/">GitHub</a>, por sua vez, é uma plataforma que permite alojar seus projetos na nuvem, desenvolvê-los de forma colaborativa, e compartilhá-los, tudo isso usando o Git por trás. Por sua popularidade, o GitHub também funciona como rede social, conectando desenvolvedores e usuários, especialmente de projetos de código aberto.</p>
 
