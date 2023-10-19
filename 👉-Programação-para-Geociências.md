@@ -7,16 +7,25 @@ Quando fazemos qualquer atividade, seguimos uma sequência lógica, mesmo que de
 
 A lógica te ajuda a desenvolver o raciocínio aplicado na formulação e resolução de problemas computacionais. Apesar das recomendações desse repositório estarem focadas em Python, entender a lógica te permitirá aprender outras linguagens com mais facilidade.
 
-Alguns recursos adicionais que podem te ajudar:
-* [Podcast Hipsters ponto tech - Ep. Algoritmos e estruturas de dados](hhttps://open.spotify.com/episode/51SuUWpvYNJVbMWESlm4DO)
+👉 Alguns recursos adicionais que podem te ajudar:
+
+* [Podcast Hipsters ponto tech - Ep. Algoritmos e estruturas de dados](https://open.spotify.com/episode/51SuUWpvYNJVbMWESlm4DO)
 * [Artigo: Algoritmos e lógica de programação](https://www.alura.com.br/artigos/algoritmos-e-logica-de-programacao)
+* [Vídeo: Lógica de programação, por onde começar? - Attekita Dev](https://www.youtube.com/watch?v=gMxQ8vxH9Vk)
+* [Shorts: Qual o melhor caminho pra quem está começando em programação?](https://youtube.com/shorts/d8L4vk9oU-g?si=FOFifg17eErubTyq)
 
 
 
 ***
 # 👉 Python 🐍
 
-Lista com sugestões de materiais e cursos gratuitos que você pode usar para estudar no seu ritmo:
+[Python](https://www.python.org/) é uma linguagem de programação de alto nível -- ou seja, escrever um programa nela é mais fácil, pois sua sintaxe é mais parecida com a linguagem humana --, versátil e de fácil aprendizado. É uma das linguagens de programação mais populares atualmente, sendo uma das mais utilizadas para Análise de Dados e Aprendizado de Máquina (_Machine Learning_).
+
+Ela foi lançada por [Guido Van Rossum em 1991](https://pt.wikipedia.org/wiki/Python), e desde então sua popularidade tem crescido muito. Segundo o [índice de popularidade de linguagens de programação (PYPL)](https://pypl.github.io/PYPL.html), que é calculado pela frequência com que tutoriais de uma dada linguagem são buscados no Google, Python é a mais popular do mundo desde meados de 2018 , e [uma das mais usadas no mundo em 2023](https://www.statista.com/statistics/793628/worldwide-developer-survey-most-used-languages/), ficando atrás apenas de JavaScript e HTML/CSS, que são focadas em desenvolvimento web.
+
+É claro que Python não é a única linguagem que poderia resolver os problemas de que vamos tratar. A [linguagem R](https://www.r-project.org/), por exemplo, é uma forte concorrente e muito popular entre cientistas. Mas a popularidade e ferramentas em nuvem fáceis de usar, como o Google Colab, fazem com que Python seja uma boa escolha para introduzir o assunto, mesmo para aqueles que nunca tiveram contato com programação.
+
+Abaixo, temos uma lista com sugestões de materiais e cursos gratuitos que você pode usar para estudar no seu ritmo:
 
 * Os materiais da disciplina MAC0115 no [e-disciplinas](https://edisciplinas.usp.br/), do IME-USP
 * [Livro interativo _Introdução à Computação com Python: um curso interativo_](https://panda.ime.usp.br/cc110/static/cc110/index.html)
@@ -46,6 +55,8 @@ Aqui vou reunir alguns sites que podem te ajudar a achar a solução para seu c�
 ***
 # Notebooks
 
-Aqui vou colocar alguns notebooks preparados para fixar conceitos básicos de programação. Abra e faça uma cópia do arquivo no seu Drive para poder editar e completar conforme avança nos estudos.
+Aqui vou colocar alguns notebooks preparados para fixar conceitos básicos de programação. Salve uma cópia do notebook no seu drive usando `Arquivo > Salvar uma cópia no Drive`. Uma pasta amarela com o nome **Colab Notebooks** será criada no seu Drive e uma cópia do arquivo estará lá. 
 
-* 👉 [Notebook Introdução - Parte I](https://colab.research.google.com/drive/1cJAQzu17Ii5ZcKEZt90Sn3omes27GEJQ?usp=sharing)
+Não tome os conteúdos como definitivos. Edite, execute e interaja com o notebook. Se ficar com dúvida, procure na internet e insira o que achou em novas células. Organize como um caderno de anotações e exemplos, para os quais você poderá voltar depois até que os conceitos estejam fixados. 
+
+* [Notebook Introdução - Parte I](https://colab.research.google.com/drive/1cJAQzu17Ii5ZcKEZt90Sn3omes27GEJQ?usp=sharing)
