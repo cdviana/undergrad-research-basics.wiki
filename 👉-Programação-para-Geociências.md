@@ -65,3 +65,4 @@ Aqui vou colocar alguns notebooks preparados para fixar conceitos básicos de pr
 Não tome os conteúdos como definitivos. Edite, execute e interaja com o notebook. Se ficar com dúvida, procure na internet e insira o que achou em novas células. Organize como um caderno de anotações e exemplos, para os quais você poderá voltar depois até que os conceitos estejam fixados. 
 
 * [Notebook Introdução - Parte I](https://colab.research.google.com/drive/1cJAQzu17Ii5ZcKEZt90Sn3omes27GEJQ?usp=sharing)
+* [Notebook Funções](https://colab.research.google.com/drive/1gYwDnICGHvpmvaexjzO5fnfDi3TH75nA?usp=sharing)
